@@ -44,6 +44,11 @@ Capped by value:
     21
     34
 
+## Exit codes
+
+- 0 means every requested sequence printed
+- 1 means a bad count, a negative limit, or an unreadable stdin line
+
 ## Caveats
 
 - the count is only bounded by memory; a million terms is slow and big
